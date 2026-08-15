@@ -1,0 +1,6 @@
+{
+  "name": "Fazal e Mula Academy",
+  "description": "Professional Online Learning & Courses Platform for Programming, English, quizzes, notes, video learning, and certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
